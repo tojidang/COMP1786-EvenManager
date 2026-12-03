@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Event Manager</string>
+    <string name="app_subtitle">Track, view, edit and save your events</string>
+    <string name="add_new_event">Add New Event</string>
+    <string name="edit_event">Edit Event</string>
+    <string name="event_name_hint">Event name *</string>
+    <string name="event_date_label">Event date *</string>
+    <string name="choose_date">Choose date</string>
+    <string name="event_location_hint">Event location *</string>
+    <string name="event_organiser_hint">Event organiser *</string>
+    <string name="event_type_label">Event type *</string>
+    <string name="event_status_label">Event status *</string>
+    <string name="save_event">Save Event</string>
+    <string name="update_event">Update Event</string>
+    <string name="cancel">Cancel</string>
+    <string name="all_events">All Events</string>
+    <string name="no_events">No events found in database. Add your first event!</string>
+</resources>
